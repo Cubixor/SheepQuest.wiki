@@ -1,6 +1,6 @@
-#Known bugs
+# Known bugs
 **Sheep movement looks weird - it is only temporary and will be improved soon.**
 
-#To do
+# To do
 **Database support**
 **Bungeecord support**
