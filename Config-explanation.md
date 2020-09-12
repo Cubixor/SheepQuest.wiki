@@ -1,4 +1,4 @@
-`# SheepQuest plugin configuration file (config.yml)
+<pre># SheepQuest plugin configuration file (config.yml)
 #
 # Read all comments carefully to do not break plugin
 #
@@ -102,4 +102,4 @@ rewards:
     - eco give %player% 0
 
 # Config version - DO NOT CHANGE IT!
-config-version: 1.0`
+config-version: 1.1<pre>
