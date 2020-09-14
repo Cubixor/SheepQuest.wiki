@@ -52,3 +52,8 @@
 | `/sq reload` | Reload all plugin configuration files | `sheepquest.setup.reload` |
 | `/sq setupmenu <arena>` | Open setup menu | `sheepquest.setup.menu` |
 | `-` | Create or remove game signs | `sheepquest.setup.signs` |
+
+### Sign setup
+#### To join games by signs create sign with this text and replace "arena" with your arena name.
+![](https://i.imgur.com/Hmc0IVBh.png)
+
