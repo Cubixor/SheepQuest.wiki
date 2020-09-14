@@ -54,6 +54,6 @@
 | `-` | Create or remove game signs | `sheepquest.setup.signs` |
 
 ### Sign setup
-#### To join games by signs create sign with this text and replace "arena" with your arena name.
+#### To join games by signs, create sign with this text and replace "arena" with your arena name.
 ![](https://i.imgur.com/Hmc0IVBh.png)
 
