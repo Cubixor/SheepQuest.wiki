@@ -1,3 +1,4 @@
+```
 # SheepQuest plugin configuration file (config.yml) For settings explanation check this page: https://github.com/Cubixor/SheepQuest/wiki/Config-explanation
 #
 # Read all comments carefully to do not break plugin
@@ -199,4 +200,5 @@ special-events:
 send-stats: true
 
 # Config version - DO NOT CHANGE IT!
-config-version: 1.5
+config-version: 1.5 
+```
