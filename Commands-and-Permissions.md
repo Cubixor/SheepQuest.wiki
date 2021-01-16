@@ -21,6 +21,7 @@
 | `/sq leave` | Leave current game| `sheepquest.play.leave` |
 | `/sq quickjoin` | Join arena which will start the fastest | `sheepquest.play.quickjoin` |
 | `/sq stats` | Show your game stats  | `sheepquest.play.stats` |
+| `/sq statsmenu` | Show your game stats menu | `sheepquest.play.stats.menu` |
 | `/sq list` | Show arena list  | `sheepquest.play.list` |
 | `/sq arenasmenu` | Open arenas menu  | `sheepquest.play.menu` |
 | `-` | Join games by signs  | `sheepquest.play.signs` |
@@ -33,6 +34,7 @@
 | `/sq forcestop <arena>` | Force arena to stop | `sheepquest.staff.stop` |
 | `/sq active <arena> <true/false>` | Activate or deactivate arena | `sheepquest.staff.active` |
 | `/sq kick <player>` | Kick player from the game | `sheepquest.staff.kick` |
+| `/sq statsmenu <player>` | Show player's game stats menu | `sheepquest.play.stats.menu.others` |
 | `/sq staffmenu <arena>` | Open staff menu | `sheepquest.staff.menu` |
 
 ### Arena setup commands and permissions (sheepquest.setup)
