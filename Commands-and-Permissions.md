@@ -1,5 +1,3 @@
-# Commands and Permissions list 
-
 #### You can use `/sq` instead of `/sheepquest` as a main plugin command.
 
 ### Basic permissions
