@@ -1,4 +1,3 @@
-```
 # SheepQuest plugin configuration file (config.yml) For settings explanation check this page: https://github.com/Cubixor/SheepQuest/wiki/Config-explanation
 #
 # Read all comments carefully to do not break plugin
@@ -9,8 +8,8 @@
 
 # Plugin messages language.
 # Available languages are:
-# en - English
-# zh - Chinese
+# en - English - default
+# zh - Chinese [by Light² (from www.mcbbs.net)]
 #
 # If you have translated the plugin and you would like me to add your translation here, let me know on my discord server:
 # http://discord.gg/AQhUVfm
@@ -200,5 +199,4 @@ special-events:
 send-stats: true
 
 # Config version - DO NOT CHANGE IT!
-config-version: 1.4
-```
+config-version: 1.5
