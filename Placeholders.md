@@ -2,14 +2,17 @@
 
 #### Download: https://www.spigotmc.org/resources/placeholderapi.6245/
 
+### WARNING! Stats placeholders only work while target player is online!
+
 | Placeholder | Description | Replacement |
 | - | - | - |
-| `sheepquest_status_arena` | Returns arena state like waiting, starting, game, ending | Replace `arena` with arena name |
-| `sheepquest_players_arena` | Returns the number of players in the arena | Replace `arena` with arena name |
-| `sheepquest_wins_player` | Returns the number of player wins | Replace `player` with player name |
-| `sheepquest_looses_player` | Returns the number of player looses | Replace `player` with player name |
-| `sheepquest_games_player` | Returns the number of games the player has played | Replace `player` with player name |
-| `sheepquest_kills_player` | Returns the number of player kills | Replace `player` with player name |
-| `sheepquest_deaths_player` | Returns the number of player deaths | Replace `player` with player name |
-| `sheepquest_sheep_player` | Returns the number of sheep collected by players | Replace `player` with player name |
-| `sheepquest_bonus-sheep_player` | Returns the number of bonus sheep collected by players | Replace `player` with player name |
+| `sheepquest_status_arena` | Returns arena state like waiting, starting, game, ending | Replace `arena` with arena's name |
+| `sheepquest_players_arena` | Returns the number of players in the arena | Replace `arena` with arena's name |
+| `sheepquest_wins_player` | Returns the number of player wins | Replace `player` with player's name |
+| `sheepquest_looses_player` | Returns the number of player looses | Replace `player` with player's name |
+| `sheepquest_games_player` | Returns the number of games the player has played | Replace `player` with player's name |
+| `sheepquest_kills_player` | Returns the number of player kills | Replace `player` with player's name |
+| `sheepquest_deaths_player` | Returns the number of player deaths | Replace `player` with player's name |
+| `sheepquest_sheep_player` | Returns the number of sheep collected by players | Replace `player` with player's name |
+| `sheepquest_bonus-sheep_player` | Returns the number of bonus sheep collected by players | Replace `player` with player's name |
+| `sheepquest_playtime_player` | Returns how much time player has played SheepQuest | Replace `player` with player's name |
