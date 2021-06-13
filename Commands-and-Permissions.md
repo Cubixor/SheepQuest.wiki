@@ -19,9 +19,12 @@
 | `/sq leave` | Leave current game| `sheepquest.play.leave` |
 | `/sq quickjoin` | Join arena which will start the fastest | `sheepquest.play.quickjoin` |
 | `/sq stats` | Show your game stats  | `sheepquest.play.stats` |
+| `/sq stats <player>` | Show other player's game stats  | `sheepquest.play.stats.others` |
 | `/sq statsmenu` | Show your game stats menu | `sheepquest.play.stats.menu` |
+| `/sq statsmenu <player>` | Show other player's game stats menu | `sheepquest.play.stats.menu.others` |
 | `/sq list` | Show arena list  | `sheepquest.play.list` |
 | `/sq arenasmenu` | Open arenas menu  | `sheepquest.play.menu` |
+| `/t <message>` | Use in-game chat  | `-` |
 | `-` | Join games by signs  | `sheepquest.play.signs` |
 
 ### Staff commands and permissions (sheepquest.staff)
@@ -32,8 +35,8 @@
 | `/sq forcestop <arena>` | Force arena to stop | `sheepquest.staff.stop` |
 | `/sq active <arena> <true/false>` | Activate or deactivate arena | `sheepquest.staff.active` |
 | `/sq kick <player>` | Kick player from the game | `sheepquest.staff.kick` |
-| `/sq statsmenu <player>` | Show player's game stats menu | `sheepquest.play.stats.menu.others` |
 | `/sq staffmenu <arena>` | Open staff menu | `sheepquest.staff.menu` |
+| `/sq playersmenu <arena>` | Open players menu | `sheepquest.staff.menu` |
 
 ### Arena setup commands and permissions (sheepquest.setup)
 | Command | Description | Permission |
@@ -41,6 +44,7 @@
 | `/sq admin` | Open administrator help page | `sheepquest.setup.help` |
 | `/sq create <arena>` | Create a new arena | `sheepquest.setup.create` |
 | `/sq delete <arena>` | Delete an existing arena | `sheepquest.setup.delete` |
+| `/sq setvip <arena> <true/false>` | Set arena as VIP or not | `sheepquest.setup.setvip` |
 | `/sq setmainlobby <arena>` | Set main lobby for arena | `sheepquest.setup.setmainlobby` |
 | `/sq setwaitingloby <arena>` | Set waiting lobby for arena | `sheepquest.setup.setwaitinglobby` |
 | `/sq setminplayers <arena> <count>` | Set minimum players count for arena | `sheepquest.setup.setminplayers` |
