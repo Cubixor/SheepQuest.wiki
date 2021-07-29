@@ -5,4 +5,12 @@ It may be caused by `spawn-protection` feature from server.properties . Just set
 
 
 ### Sheep movement looks weird
-I know about it an I'll try to improve it in the future versions. It was supposed to be temporary and it's programmed not exactly as it should be.
+I know about it an I'll try to improve it in the future versions. Spigot doesn't have a built-in pathfinding api and creating one by yourself isn't the easiest thing to do.
+
+
+### Carried sheep are invisible (1.9 and 1.10)
+In these two spigot versions there was a bug which made carried entities invisible. I've made a small fix which removes this bug, but for some reason it only works on spigot but not on paper or other spigot forks. So if you encounter this bug either switch to classic spigot or to another version.
+
+
+### Server isn't displaying custom characters correctly
+If your server doesn't display charracters like `»`, `«`, `ą`, `ę` correctly, try adding `-Dfile.encoding=UTF-8` to your server startup script. This bug appears often on older spigot versions running on a windows machine.
