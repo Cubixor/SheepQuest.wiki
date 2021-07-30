@@ -75,7 +75,7 @@ bungee:
   # WARNING! You can use it only if you have enabled saving stats and arenas to database.
   #
   # WARNING! If you enable this option remember to upload the plugin to the bungeecord server and
-  # to fill in the connection.yml file with info that is needed to connect to bungeecord server. [true/fallse]
+  # to fill in the connection.yml file with info that is needed to connect to bungeecord server. [true/false]
   bungee-mode: false
 
   # What should happen to the player who left the game?
@@ -141,6 +141,14 @@ use-main-lobby: true
 # If false, player will be teleported to main lobby or previous location, depending on "use-main-lobby" is set to true or false. [true/false]
 auto-join-on-end: true
 
+# Date format in plugin messages.
+# If you don't know how to create proper date format check this page: https://docs.oracle.com/javase/8/docs/api/java/time/format/DateTimeFormatter.html
+# (Scroll down to "Patterns for Formatting and Parsing" section)
+date-format: "dd/MM/yyyy"
+
+# Color of join sheep (which you can spawn using /sq spawnjoinsheep) used for quick joining.
+join-sheep-color: MAGENTA
+
 # Item types and slots.
 # type - item name. Full item list on https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html [item name]
 # slot - slot number. Available slot numbers are 0-8.
@@ -148,15 +156,14 @@ items:
   team-choose-item:
     type: CHEST
     slot: 0
+  kit-choose-item:
+    type: STONE_SWORD
+    slot: 1
   leave-item:
     type: CLOCK
     slot: 8
-  weapon-item:
-    type: IRON_SWORD
-    slot: 0
   sheep-item:
     type: SADDLE
-    slot: 1
 
 # Settings connected to in-game effects. You can enable or disable each of them [true/false]
 effects:
@@ -164,37 +171,219 @@ effects:
   kill-blindness: true
   kill-slowness: true
 
-# All sounds that are played during game. Full sound list available here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html [sound]
-sounds:
-  join: ENTITY_ENDERMAN_TELEPORT
-  leave: ENTITY_ENDERMAN_TELEPORT
-  team-choose: UI_BUTTON_CLICK
-  countdown: BLOCK_NOTE_BLOCK_PLING
-  start: ENTITY_ENDERDRAGON_AMBIENT
-  sheep-pick: ENTITY_HORSE_SADDLE
-  sheep-drop: ITEM_ARMOR_EQUIP_LEATHER
-  sheep-bring: ENTITY_PLAYER_LEVELUP
-  sheep-spawn: ENTITY_CHICKEN_EGG
-  death: BLOCK_ANVIL_LAND
-  kill: ENTITY_ELDER_GUARDIAN_CURSE
-  respawn-countdown: ENTITY_EXPERIENCE_ORB_PICKUP
-  respawn: ENTITY_ENDERMAN_TELEPORT
-  ending-countdown: BLOCK_NOTE_BLOCK_HAT
-  win: ENTITY_ENDER_DRAGON_DEATH
-  defeat: ENTITY_WITHER_SPAWN
+# All sounds that are played during game.
+#
+# Full sound list available here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html [sound]
+#
+# How to configure:
+# name: - sound name, do not change it
+#   enabled: true - enable or disable the sound [true/false]
+#   sound: UI_BUTTON_CLICK - sound type, choose one from the list mentioned above [sound]
+#   volume: 1 - sound volume [float]
+#   pitch: 1 - sound pitch [float]
 
-# All particles that appear in game. Full particle list available here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html [particle]
+sounds:
+  join:
+    enabled: true
+    sound: ENTITY_ENDERMAN_TELEPORT
+    volume: 1
+    pitch: 1
+  leave:
+    enabled: true
+    sound: ENTITY_ENDERMAN_TELEPORT
+    volume: 1
+    pitch: 1
+  click:
+    enabled: true
+    sound: UI_BUTTON_CLICK
+    volume: 1
+    pitch: 1
+  countdown:
+    enabled: true
+    sound: BLOCK_NOTE_BLOCK_PLING
+    volume: 100
+  start:
+    enabled: true
+    sound: ENTITY_ENDER_DRAGON_GROWL
+    volume: 100
+    pitch: 1
+  sheep-pick:
+    enabled: true
+    sound: ENTITY_HORSE_SADDLE
+    volume: 100
+    pitch: 1
+  sheep-drop:
+    enabled: true
+    sound: ITEM_ARMOR_EQUIP_LEATHER
+    volume: 100
+    pitch: 1
+  sheep-bring:
+    enabled: true
+    sound: ENTITY_PLAYER_LEVELUP
+    volume: 1
+    pitch: 1
+  sheep-spawn:
+    enabled: true
+    sound: ENTITY_CHICKEN_EGG
+    volume: 1
+    pitch: 1
+  death:
+    enabled: true
+    sound: BLOCK_ANVIL_LAND
+    volume: 100
+    pitch: 0
+  kill:
+    enabled: true
+    sound: ENTITY_IRON_GOLEM_DEATH
+    volume: 100
+    pitch: 1.2
+  respawn-countdown:
+    enabled: true
+    sound: ENTITY_EXPERIENCE_ORB_PICKUP
+    volume: 100
+    pitch: 1
+  respawn:
+    enabled: true
+    sound: ENTITY_ENDERMAN_TELEPORT
+    volume: 1
+    pitch: 1
+  ending-countdown:
+    enabled: true
+    sound: BLOCK_NOTE_BLOCK_HAT
+    volume: 100
+    pitch: 1
+  win:
+    enabled: true
+    sound: ENTITY_ENDER_DRAGON_DEATH
+    volume: 100
+    pitch: 1
+  defeat:
+    enabled: true
+    sound: ENTITY_WITHER_SPAWN
+    volume: 100
+    pitch: 1
+  dash:
+    enabled: true
+    sound: ENTITY_GHAST_SHOOT
+    volume: 1
+    pitch: 1
+  throw-sheep:
+    enabled: true
+    sound: ENTITY_GHAST_SHOOT
+    volume: 1
+    pitch: 1
+  launch-players:
+    enabled: true
+    sound: ENTITY_GHAST_SHOOT
+    volume: 1
+    pitch: 1
+  bonus-sheep-spawn:
+    enabled: true
+    sound: ENTITY_GENERIC_EXPLODE
+    volume: 1
+    pitch: 0.9
+  bonus-sheep-bring:
+    enabled: true
+    sound: ENTITY_PLAYER_LEVELUP
+    volume: 1
+    pitch: 0
+
+# All particles that appear in game.
+#
+# Full particle list for versions from 1.9 up to latest available here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html
+# Full particle list for version 1.8 available here: https://hastebin.com/uyebofosen.less
+# WARNING! Remember to use proper particle list while editing this section!!!
+#
+# How to configure:
+# name: - particle name, do not change it
+#   enabled: true - enable or disable the particle [true/false]
+#   particle: CLOUD - particle type, choose one from the list mentioned above [particle]
+#   count: 50 - the number of particles [number]
+#   offset: 1 - the maximum random offset on all the axis [float]
+#   speed: 1 - particle speed [float]
 particles:
-  join: CLOUD
-  leave: CLOUD
-  sheep-bring: VILLAGER_HAPPY
-  sheep-spawn: SPELL_WITCH
-  death: END_ROD
-  respawn: CLOUD
-  win: HEART
+  join:
+    enabled: true
+    particle: CLOUD
+    count: 50
+    offset: 1
+    speed: 0.1
+  leave:
+    enabled: true
+    particle: CLOUD
+    count: 50
+    offset: 1
+    speed: 0.1
+  sheep-bring:
+    enabled: true
+    particle: VILLAGER_HAPPY
+    count: 50
+    offset: 1
+    speed: 0.1
+  sheep-spawn:
+    enabled: true
+    particle: SPELL_WITCH
+    count: 50
+    offset: 1
+    speed: 0.1
+  death:
+    enabled: true
+    particle: SPELL_INSTANT
+    count: 50
+    offset: 0.1
+    speed: 0.1
+  respawn:
+    enabled: true
+    particle: CLOUD
+    count: 50
+    offset: 1
+    speed: 0.1
+  win:
+    enabled: true
+    particle: HEART
+    count: 30
+    offset: 0.5
+    speed: 0.1
+  dash:
+    enabled: true
+    particle: CLOUD
+    count: 50
+    offset: 1
+    speed: 0.1
+  throw-sheep:
+    enabled: true
+    particle: CLOUD
+    count: 50
+    offset: 1
+    speed: 0.1
+  launch-players:
+    enabled: true
+    particle: CLOUD
+    count: 50
+    offset: 1
+    speed: 0.1
+  bonus-sheep-spawn:
+    enabled: true
+    particle: EXPLOSION_HUGE
+    count: 1
+    offset: 0
+    speed: 0.1
+  bonus-sheep-bring:
+    enabled: true
+    particle: PORTAL
+    count: 70
+    offset: 1
+    speed: 0.1
+  bonus-sheep-carrying:
+    enabled: true
+    particle: FLAME
+    count: 50
+    offset: 0.1
+    speed: 0.1
 
   # WARNING! You can't change blood particles, there is only an option to enable or disable it. [true/false]
   enable-blood: true
+
 
 # If true, blocks behind signs will be changed depending on game state. [true/false]
 color-signs: true
@@ -236,6 +425,124 @@ rewards:
   4:
     - eco give %player% 0
 
+
+# Kits' settings
+# Full item list on https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html
+kits:
+
+  # Standard kit settings
+  standard:
+
+    # Should this kit be enabled? [true/false]
+    enabled: true
+
+    # Item that represents this kit in kits menu [item name]
+    menu-icon: IRON_SWORD
+
+    # Primary weapon for this kit. [item name]
+    primary-weapon: IRON_SWORD
+
+    # Secondary weapon for this kit
+    # By default it's disabled (null) in standard kit [item name]
+    secondary-weapon: null
+
+    # Should players with this kit receive shields? [true/false]
+    shield: false
+
+    # Should dash effect (double jump) be enabled for this kit? [true/false]
+    dash: true
+
+    # Dash power
+    # The higher this number is, the further player will be launched. [float]
+    dash-power: 1.2
+
+    # Dash power in Y axis
+    # The higher this number is, the higher player will be launched. [float]
+    dash-power-y: 0.3
+
+    # Dash use cooldown [seconds]
+    dash-cooldown: 3
+
+  # Archer kit settings
+  archer:
+
+    # Should this kit be enabled? [true/false]
+    enabled: true
+
+    # Item that represents this kit in kits menu [item name]
+    menu-icon: BOW
+
+    # Primary weapon for this kit. [item name]
+    primary-weapon: WOODEN_SWORD
+
+    # Secondary weapon for this kit
+    # You can choose bow or crossbow in archer kit. [item name]
+    secondary-weapon: BOW
+
+    # Should players with this kit receive shields? [true/false]
+    shield: false
+
+    # Arrow type for this kit.
+    # You can choose between arrows, spectral arrows and tipped arrows. [item name]
+    arrow-type: ARROW
+
+    # Number of seconds every which player will receive an arrow. [seconds]
+    arrow-interval: 5
+
+  # Athlete kit settings
+  athlete:
+
+    # Should this kit be enabled? [true/false]
+    enabled: true
+
+    # Item that represents this kit in kits menu [item name]
+    menu-icon: FEATHER
+
+    # Primary weapon for this kit. [item name]
+    primary-weapon: WOODEN_AXE
+
+    # Secondary weapon for this kit
+    # It's an item which is used for launch other players up. [item name]
+    secondary-weapon: FEATHER
+
+    # Should players with this kit receive shields? [true/false]
+    shield: false
+
+    # Should ability to throw sheep be enabled for this kit? [true/false]
+    throw-sheep: true
+
+    # Sheep throw power
+    # The higher this number is, the further sheep will be launched. [float]
+    throw-sheep-power: 1.2
+
+    # Sheep throw power in Y axis
+    # The higher this number is, the higher sheep will be launched. [float]
+    throw-sheep-power-y: 0.4
+
+    # Damage that thrown sheep causes. [float]
+    throw-sheep-damage: 4
+
+    # Should ability to launch nearby players be enabled for this kit? [true/false]
+    launch-players: true
+
+    # Range in which item for launching players will work.
+    launch-players-range: 3
+
+    # Players launch power
+    # The higher this number is, the further players will be launched. [float]
+    launch-players-power: 1.6
+
+    # Players launch power in Y axis
+    # The higher this number is, the higher players will be launched. [float]
+    launch-players-power-y: 0.8
+
+    # Damage that nearby players will receive when launched.
+    launch-players-damage: 5
+
+    # Cooldown for launching nearby players up.
+    launch-players-cooldown: 10
+
+
 # All special game events' settings
 special-events:
 
@@ -253,31 +560,20 @@ special-events:
     enabled: true
 
     # Bonus sheep color. List of colors: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/DyeColor.html [color]
-    color: PURPLE
+    color: MAGENTA
 
     # Bonus sheep speed. [float]
     speed: 1.0
 
-    # Bonus sheep points
+    # Bonus sheep points [number]
     points: 3
 
-    # Bonus sheep particles
-    particles:
-      spawn: EXPLOSION_HUGE
-      bring: DRAGON_BREATH
-      carrying: FLAME
-
-    # Bonus sheep sounds
-    sounds:
-      spawn: ENTITY_GENERIC_EXPLODE
-      bring: ENTITY_PLAYER_LEVELUP
-
 # Can plugin send usage statistics to the author using bStats software?
-# Please, leave it enabled if you want to help me working on the plugin.
+# Please, leave it enabled if you want to help me working on the plugin. [true/false]
 send-stats: true
 
 # Config version - DO NOT CHANGE IT!
-config-version: 1.6
+config-version: 1.7
 ```
 
 ## connection.yml
