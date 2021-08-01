@@ -1,5 +1,9 @@
 # Frequently asked questions
 
+### X is not working and there are no errors in console
+If something isn't working and there aren't any errors in the console it may be because of other plugins installed on your server. Sometimes they affect player or world which causes bugs. Try testing plugin on a server without any other plugins and check if the bug still exists.
+
+
 ### Players can't join by clicking signs
 It may be caused by `spawn-protection` feature from server.properties . Just set it to 0.
 
