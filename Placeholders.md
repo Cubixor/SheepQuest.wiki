@@ -16,3 +16,6 @@
 | `sheepquest_sheep_player` | Returns the number of sheep collected by players | Replace `player` with player's name |
 | `sheepquest_bonus-sheep_player` | Returns the number of bonus sheep collected by players | Replace `player` with player's name |
 | `sheepquest_playtime_player` | Returns how much time player has played SheepQuest | Replace `player` with player's name |
+
+
+### You can also use {player-name} inside a placeholder instead of actual player name to get the name of player for who placeholder will be displayed.
