@@ -8,10 +8,6 @@ If something isn't working and there aren't any errors in the console it may be 
 It may be caused by `spawn-protection` feature from server.properties . Just set it to 0.
 
 
-### Sheep movement looks weird
-I know about it an I'll try to improve it in the future versions. Spigot doesn't have a built-in pathfinding api and creating one by yourself isn't the easiest thing to do.
-
-
 ### Carried sheep are invisible (1.9 and 1.10)
 In these two spigot versions there was a bug which made carried entities invisible. I've made a small fix which removes this bug, but for some reason it only works on spigot but not on paper or other spigot forks. So if you encounter this bug either switch to classic spigot or to another version.
 
