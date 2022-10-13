@@ -1,8 +1,6 @@
-### If you'd like to use any of these placeholders in other plugins you have to add PlaceholderAPI plugin to your server.
+#### If you'd like to use any of these placeholders in other plugins you have to add PlaceholderAPI plugin to your server.
 
-#### Download: https://www.spigotmc.org/resources/placeholderapi.6245/
-
-### WARNING! Stats placeholders only work while target player is online!
+Download: https://www.spigotmc.org/resources/placeholderapi.6245/
 
 | Placeholder | Description | Replacement |
 | - | - | - |
@@ -19,4 +17,5 @@
 | `sheepquest_top_x` | Returns the player at the x place in the ranking (most wins) | Replace `x` with desired position (1,2,3 etc.) |
 | `sheepquest_pos_player` | Returns the player position in the ranking (most wins) | Replace `player` with player's name |
 
-### You can also use {player-name} inside a placeholder instead of actual player name to get the name of player for who placeholder will be displayed.
+#### WARNING! Stats placeholders only work while target player is online!
+#### You can also use {player-name} inside a placeholder instead of actual player name to get the name of player for who placeholder will be displayed.
