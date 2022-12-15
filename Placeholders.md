@@ -18,7 +18,6 @@
 | `sheepquest_bonus-sheep_player` | Returns the number of bonus sheep collected by players | Replace `player` with player's name |
 | `sheepquest_playtime_player` | Returns how much time player has played SheepQuest | Replace `player` with player's name |
 | `sheepquest_top_x` | Returns the player at the x place in the ranking (most wins) | Replace `x` with desired position (1,2,3 etc.) |
-| `sheepquest_topwins_x` | Returns the number of wins of player at the x place in the ranking | Replace `x` with desired position (1,2,3 etc.) |
 | `sheepquest_pos_player` | Returns the player position in the ranking (most wins) | Replace `player` with player's name |
 
 **You can also use {player-name} inside a placeholder instead of actual player name to get the name of player for who placeholder will be displayed.**
