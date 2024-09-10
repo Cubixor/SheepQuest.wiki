@@ -8,6 +8,7 @@
 
 
 # Bungeecord/Velocity installation
+All bungee settings also apply to Velocity. So both bungee-mode and simple-bungee-mode will also work with Velocity. The term "proxy server" in this tutorial refers to Bungeecord or Velocity, depending on what you are using.
 
 There are two ways to use this plugin on multiple spigot servers connected by Bungeecord or Velocity proxy. <br>
 1. `bungee-mode` (multiple servers, each with one or more arenas, all arenas available form all servers, additional configuration needed)
@@ -22,16 +23,16 @@ There are two ways to use this plugin on multiple spigot servers connected by Bu
 ### `bungee-mode`
 
 
-1. Put downloaded plugin in each spigot server's plugin folder and in you bungeecord server's plugin folder.
-2. Start your bungeecord server. Communication between servers is based on sockets and if you'd like to change your socket server port (default is `3000`) do it in `connection-proxy.yml` file in your bungeecord server's plugin folder and restart the server.
+1. Put downloaded plugin in each spigot server's plugin folder and in you proxy server's plugin folder.
+2. Start your proxy server. Communication between servers is based on sockets and if you'd like to change your socket server port (default is `3000`) do it in `connection-proxy.yml` file in your proxy server's plugin folder and restart the server.
 3. Start spigot server to generate the files, then stop it and go to the `/plugins/SheepQuest/` folder.
-4. Firstly edit `connection.yml` file: set your server name to be the same as in your bungeecord config.yml, set your bungeecord server's hostname and your socket server port (that you have set in step 2). Read the comments in the files carefully!
+4. Firstly edit `connection.yml` file: set your server name to be the same as in your proxy config, set your bungeecord server's hostname and your socket server port (that you have set in step 2). Read the comments in the files carefully!
 5. Then edit `config.yml` file: enter your mysql server details to `database` section and set `database-stats` to `true`, set `bungee-mode` in `bungee` section to `true` and put the name of your lobby server in the `lobby-server` field. Finally you can edit other things in your config.yml
 6. Repeat steps 3-5 for all your spigot servers
 7. And you are done! Now you can start all your servers and start creating arenas!
 
 
 ### `simple-bungee-mode`
-1. Install the plugin on all your spigot servers according to the spigot instalation section. DO NOT install the plugin on your bungeecord server.
+1. Install the plugin on all your spigot servers according to the spigot instalation section. DO NOT install the plugin on your proxy server.
 2. Enable `simple-bungee-mode` on all your spigot servers. DO NOT enable `bungee-mode`
 3. And you are done! After you create an arena on your server, when players join it, they will automatically join the arena. Server will use it's MOTD to display arena state.
