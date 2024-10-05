@@ -41,7 +41,7 @@
 | `/sq staff` | Open staff help page | `sheepquest.staff.help` |
 | `/sq forcestart <arena>` | Force arena to start | `sheepquest.staff.start` |
 | `/sq forcestop <arena>` | Force arena to stop | `sheepquest.staff.stop` |
-| `/sq active <arena> <true/false>` | Activate or deactivate arena | `sheepquest.staff.active` |
+| `/sq setactive <arena> <true/false>` | Activate or deactivate arena | `sheepquest.staff.active` |
 | `/sq kick <player>` | Kick player from the game | `sheepquest.staff.kick` |
 | `/sq staffmenu <arena>` | Open staff menu | `sheepquest.staff.menu` |
 | `/sq playersmenu <arena>` | Open players menu | `sheepquest.staff.menu` |
