@@ -25,8 +25,9 @@
 | `/sq statsmenu <player>` | Show other player's game stats menu | `sheepquest.play.stats.menu.others` |
 | `/sq list` | Show arena list  | `sheepquest.play.list` |
 | `/sq arenasmenu` | Open arenas menu  | `sheepquest.play.menu` |
-| `/t <message>` | Use in-game chat  | `-` |
 | `-` | Join games by signs  | `sheepquest.play.signs` |
+
+<!---| `/t <message>` | Use in-game chat  | `-` |-->
 
 ### Kits permissions (sheepquest.kits)
 | Description | Permission | Added by default? |
