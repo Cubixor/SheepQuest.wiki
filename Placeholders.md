@@ -19,6 +19,7 @@
 | `sheepquest_bonus-sheep` | Returns the number of bonus sheep collected by players |  |
 | `sheepquest_playtime` | Returns how much time player has played SheepQuest |  |
 | `sheepquest_team` | Returns player's team (if player is in game) |  |
+| `sheepquest_teamcolor` | Returns player's team color (if player is in game) |  |
 
 <!---
 | `sheepquest_top_x` | Returns the player at the x place in the ranking (most wins) | Replace `x` with desired position (1,2,3 etc.) |
