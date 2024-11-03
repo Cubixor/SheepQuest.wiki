@@ -21,8 +21,6 @@
 | `/sq quickjoin` | Join arena which will start the fastest | `sheepquest.play.quickjoin` |
 | `/sq stats` | Show your game stats  | `sheepquest.play.stats` |
 | `/sq stats <player>` | Show other player's game stats  | `sheepquest.play.stats.others` |
-| `/sq statsmenu` | Show your game stats menu | `sheepquest.play.stats.menu` |
-| `/sq statsmenu <player>` | Show other player's game stats menu | `sheepquest.play.stats.menu.others` |
 | `/sq list` | Show arena list  | `sheepquest.play.list` |
 | `/sq arenasmenu` | Open arenas menu  | `sheepquest.play.menu` |
 | `-` | Join games by signs  | `sheepquest.play.signs` |
@@ -44,8 +42,6 @@
 | `/sq forcestop <arena>` | Force arena to stop | `sheepquest.staff.stop` |
 | `/sq setactive <arena> <true/false>` | Activate or deactivate arena | `sheepquest.staff.active` |
 | `/sq kick <player>` | Kick player from the game | `sheepquest.staff.kick` |
-| `/sq staffmenu <arena>` | Open staff menu | `sheepquest.staff.menu` |
-| `/sq playersmenu <arena>` | Open players menu | `sheepquest.staff.menu` |
 
 ### Arena setup commands and permissions (sheepquest.setup)
 | Command | Description | Permission |
@@ -67,7 +63,5 @@
 | `/sq spawnjoinsheep` | Spawn game join sheep | `sheepquest.setup.joinsheep` |
 | `/sq removejoinsheep` | Remove nearby join sheep | `sheepquest.setup.joinsheep` |
 | `/sq setteamarea <arena> <team>` | Set teams' areas for arena | `sheepquest.setup.setteamarea` |
-| `/sq reload` | Reload all plugin configuration files | `sheepquest.setup.reload` |
-| `/sq setupmenu <arena>` | Open setup menu | `sheepquest.setup.menu` |
 | `-` | Create or remove game signs | `sheepquest.setup.signs` |
 
