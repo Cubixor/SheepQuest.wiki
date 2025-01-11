@@ -20,6 +20,9 @@
 | `sheepquest_playtime` | Returns how much time player has played SheepQuest |  |
 | `sheepquest_team` | Returns player's team (if player is in game) |  |
 | `sheepquest_teamcolor` | Returns player's team color (if player is in game) |  |
+| `sheepquest_totalplayers`  | Returns the total number of players playing the minigame                  |                                   |
+| `sheepquest_top_player_x`  | Returns the player in the ranking at a given position (wins)              | Replace `x` with position (1-10)  |
+| `sheepquest_top_value_x`   | Returns the number of wins of a player in the ranking at a given position | Replace `x` with position (1-10)  |
 
 <!---
 | `sheepquest_top_x` | Returns the player at the x place in the ranking (most wins) | Replace `x` with desired position (1,2,3 etc.) |
